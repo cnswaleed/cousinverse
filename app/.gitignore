@@ -1,0 +1,10 @@
+node_modules/
+.expo/
+android/
+ios/
+!modules/**/android/
+!modules/**/ios/
+keys/
+google-services.json
+*.apk
+build-android.log

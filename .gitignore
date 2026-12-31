@@ -1,0 +1,24 @@
+# Secrets: never upload these
+keys/
+*.jks
+*.p8
+*service-account*.json
+*firebase-adminsdk*.json
+config.json
+*.env
+deploy-settings.json
+
+# The family's data
+data/
+
+# Made by the build, or downloads
+node_modules/
+.expo/
+.gradle/
+.cxx/
+build/
+*.apk
+*.zip
+*.log
+server-url.txt
+Claude outputs/

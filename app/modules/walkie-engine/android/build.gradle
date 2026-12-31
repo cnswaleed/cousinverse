@@ -1,0 +1,24 @@
+plugins {
+  id 'com.android.library'
+  id 'expo-module-gradle-plugin'
+}
+
+group = 'com.cns.cousinverse.walkie'
+version = '1.0.0'
+
+android {
+  namespace "com.cns.cousinverse.walkie"
+  defaultConfig {
+    versionCode 1
+    versionName "1.0.0"
+  }
+  lintOptions {
+    abortOnError false
+  }
+}
+
+dependencies {
+  implementation "com.squareup.okhttp3:okhttp:4.9.2"
+  // Pinned: later releases retire FirebaseMessaging.getToken, which the server relies on.
+  implementation "com.google.firebase:firebase-messaging:25.0.1"
+}

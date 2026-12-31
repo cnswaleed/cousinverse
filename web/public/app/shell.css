@@ -1,0 +1,8 @@
+html, body { height: 100%; margin: 0; background: #005b63; }
+body { overflow: hidden; overscroll-behavior: none; -webkit-tap-highlight-color: transparent; }
+#root { display: flex; height: 100%; flex: 1; }
+input, textarea { outline-color: #005b63; }
+/* A long press must talk, not select text or open a menu. */
+[data-testid="talk"], [data-testid="talk"] * {
+  touch-action: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none;
+}

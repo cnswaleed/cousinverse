@@ -1,0 +1,4 @@
+# Change this name to your own domain. Caddy gets the https certificate by itself.
+cousins.example.com {
+	reverse_proxy 127.0.0.1:4600
+}

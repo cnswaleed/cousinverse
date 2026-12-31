@@ -1,0 +1,10 @@
+{
+  "platforms": ["apple", "android", "web"],
+  "apple": {
+    "modules": ["WalkieEngineModule"],
+    "appDelegateSubscribers": ["WalkieAppDelegate"]
+  },
+  "android": {
+    "modules": ["com.cns.cousinverse.walkie.WalkieEngineModule"]
+  }
+}

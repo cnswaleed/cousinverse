@@ -1,0 +1,20 @@
+{
+  "name": "cousinverse-server",
+  "version": "1.0.0",
+  "description": "Family server for The Cousinverse app",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test --test-concurrency=1 test/server.test.js test/push.test.js test/cloud.test.js test/website.test.js"
+  },
+  "dependencies": {
+    "@breezystack/lamejs": "^1.2.7",
+    "firebase-admin": "^14.7.0",
+    "web-push": "^4.0.0",
+    "ws": "^8.23.4"
+  }
+}

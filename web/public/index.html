@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>The Cousinverse admin</title>
+<link rel="icon" href="/icon.png">
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="gate" id="gate" hidden>
+  <form id="login">
+    <div><h1>The Cousinverse</h1><p class="quiet">Admin panel. Sign in with your app account.</p></div>
+    <label>Phone number<input name="phone" type="tel" autocomplete="username" placeholder="0300 1234567" required></label>
+    <label>Password<input name="password" type="password" autocomplete="current-password" required></label>
+    <p class="error" role="alert" hidden></p>
+    <button>Sign in</button>
+  </form>
+</div>
+<div class="app" id="app" hidden>
+  <nav class="side" aria-label="Sections">
+    <h1 id="family"></h1>
+    <button data-tab="cousins">Cousins</button>
+    <button data-tab="talks">Talks</button>
+    <button data-tab="chat">Chat</button>
+    <button data-tab="events">Events</button>
+    <button data-tab="photos">Photos</button>
+    <button data-tab="settings">Settings</button>
+    <button class="out" id="signout">Sign out</button>
+  </nav>
+  <main id="main" tabindex="-1"></main>
+</div>
+<dialog id="dialog"></dialog>
+<div class="toast" id="toast" role="status" hidden></div>
+<script src="/config.js"></script>
+<script type="module" src="/admin.js"></script>
+</body>
+</html>
